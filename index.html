@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate QR codes instantly from text or URLs.">
+    <title>QR Code Generator</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="main-container">
+
+        <div class="qr-card">
+
+            <div class="header">
+                <div class="logo">
+                    <i class="fa-solid fa-qrcode"></i>
+                </div>
+
+                <h1>QR Code Generator</h1>
+
+                <p>
+                    Enter any text or URL and generate your QR code instantly.
+                </p>
+            </div>
+
+            <div class="input-section">
+
+                <label for="qrText">Enter Text or URL</label>
+
+                <div class="input-box">
+                    <i class="fa-solid fa-link"></i>
+
+                    <input type="text" id="qrText" placeholder="Enter text or https://example.com" maxlength="500" autocomplete="off">
+                </div>
+
+                <div class="input-details">
+                    <span id="errorMessage"></span>
+                    <span id="characterCount">0 / 500</span>
+                </div>
+
+            </div>
+
+            <div class="button-container">
+
+                <button type="button" id="generateBtn" class="generate-btn">
+                    <i class="fa-solid fa-qrcode"></i>
+                    Generate QR
+                </button>
+
+                <button type="button" id="clearBtn" class="clear-btn">
+                    <i class="fa-solid fa-trash"></i>
+                    Clear
+                </button>
+
+            </div>
+
+            <div id="loadingSection" class="loading-section hidden">
+
+                <div class="spinner"></div>
+
+                <p>Generating QR Code...</p>
+
+            </div>
+
+            <div id="qrResult" class="qr-result hidden">
+
+                <div class="success-message">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>QR Code Generated Successfully!</span>
+                </div>
+
+                <div class="qr-image-box">
+                    <img id="qrImage" src="" alt="Generated QR Code">
+                </div>
+
+                <p class="scan-text">
+                    Scan this QR code using your phone camera
+                </p>
+
+                <button type="button" id="downloadBtn" class="download-btn">
+                    <i class="fa-solid fa-download"></i>
+                    Download QR Code
+                </button>
+
+            </div>
+
+            <div class="features">
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <p>Instant</p>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <p>Easy to Use</p>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-download"></i>
+                    <p>Downloadable</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+            <p>
+                QR Code Generator | Built using HTML, CSS & JavaScript
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
